@@ -879,6 +879,7 @@ button {
 .thumb-video,
 .thumb-image {
   position: absolute;
+ opacity: 0.8;
   inset: 0;
   width: 100%;
   /* height: 100%; */
@@ -956,7 +957,7 @@ button {
 }
 .works-stack .thumb-overlay strong,
 .thumb-overlay span{
-  color: #fff;
+   color: #8A3F29;
 }
 
 
@@ -1846,10 +1847,11 @@ body {
 
 /* 클릭할 수 있는 요소 */
 a,
+slider-controls,
 button,
 .slider-btn,
 .slider-btn:hover,
-.slider-btn:active 
+.slider-btn:active,
 [role="button"],
 input[type="button"],
 input[type="submit"],
@@ -1933,9 +1935,9 @@ summary * {
 /* 세로형 썸네일의 원본 비율 유지 */
 .video-edit-card img {
   display: block;
+  opacity: 0.8;
   width: 100%;
   height: auto;
-  opacity: 0.8;
 }
 
 .videoTrack .thumb-overlay {
@@ -1948,7 +1950,7 @@ summary * {
 .videoTrack .thumb-overlay strong,
 .videoTrack .thumb-overlay span,
 .videoTrack .thumb-overlay p {
-  color: #732513;
+  color: #aa805d;
 }
 
 
@@ -1957,4 +1959,48 @@ summary * {
   .video-edit-track > .video-edit-card {
     flex-basis: 75%;
   }
+}
+
+/* 카카오 배너 크기 조절 */
+.KAKAO_BANNER .KAKAO-BANNER-edit {
+  flex: 0 0 calc((100% - 72px) / 4);
+  min-width: 0;
+}
+
+.KAKAO_BANNER .work-row-head h3,
+.KAKAO_BANNER .work-row-head p,
+.KAKAO_BANNER .thumb-overlay strong,
+.KAKAO_BANNER .thumb-overlay span,
+.KAKAO_BANNER .thumb-overlay p{
+  color: #5A382D;
+}
+
+.KAKAO_BANNER .KAKAO-BANNER-edit a {
+  display: block;
+}
+
+.KAKAO_BANNER .KAKAO-BANNER-edit img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.8;
+}
+
+/* 모바일 */
+@media (max-width: 760px) {
+  .KAKAO_BANNER .KAKAO-BANNER-edit {
+    flex-basis: 75%;
+  }
+}
+
+.brand_title_01 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand_title_01 img {
+  width: 100px;
+  height: 50px;
+  display: block;
 }
